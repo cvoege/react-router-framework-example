@@ -9,7 +9,7 @@ export default function Component({ loaderData }: Route.ComponentProps) {
   const { post } = loaderData;
   return (
     <div>
-      <p>This is the edit page for {post.id}</p>
+      <h3>This is the edit page for {post.id}</h3>
       <div>
         <Link to={`/posts/${post.id}`}>Back to post</Link>
       </div>

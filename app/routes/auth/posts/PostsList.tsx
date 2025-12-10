@@ -16,6 +16,7 @@ export default function Component({ loaderData }: Route.ComponentProps) {
   const limit = searchParams.get("limit");
   return (
     <div>
+      <h2>Posts</h2>
       {posts.map((post) => (
         <div key={post.id}>
           <Link to={`/posts/${post.id}`}>{post.name}</Link>
