@@ -85,3 +85,13 @@ This template comes with [Tailwind CSS](https://tailwindcss.com/) already config
 ---
 
 Built with ❤️ using React Router.
+
+
+# Notes
+
+* Still has the annoying path delay thing. Working around it with the whole Await deal should still be possible but it's lame to end up having to do that with such a comprehensive framework
+* Any change in search params triggers loaders no matter what
+* Doesn't have the level of type safety that tanstack router has, but has some. Notably no type safety on search params, on links. But it does have type safety on loaders.
+* Lazy loading and stuff is super automatic and seems to work well.
+* Feels like some utilities are frustratingly missing. The biggest thing is the way that you have to constantly parse and unparse URLSearchParams for Link components since they only work with `search`. Search params in general feel like an afterthought. Another one is constructing paths, you just have to use string templating or `generatePath`, which isn't very refactorable.
+* Still have to declare all your routes centrally. It's not as bad here, the boilerplate is pretty small, and it makes it so you can define your file structure how you want. But it is one thing to do on every route.

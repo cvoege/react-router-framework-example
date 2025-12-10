@@ -1,5 +1,5 @@
+import { Link } from "react-router";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -9,5 +9,14 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return (
+    <>
+      <p>
+        <Link to="/posts">Log In</Link>
+      </p>
+      <p>
+        <Link to="/badroute">Broken Route Because No Type Safe</Link>
+      </p>
+    </>
+  );
 }
